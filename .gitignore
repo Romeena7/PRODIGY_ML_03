@@ -1,0 +1,47 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.so
+
+# VS Code
+.ipynb_checkpoints/
+.vscode/
+
+# Environment files
+.env
+*.env
+*.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs and cache
+*.log
+*.sqlite3
+*.db
+.cache/
+*.pkl
+*.h5
+
+# Model outputs and plots
+plots/
+checkpoints/
+runs/
+*.pt
+*.ckpt
+
+# Streamlit
+.streamlit/
+
+# Conda environment files
+conda-meta/
+*.yaml
+
+# Git
+*.orig
+*.rej
